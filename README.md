@@ -1,1 +1,1 @@
-# -powerlifting-classification
+# powerlifting-classification
