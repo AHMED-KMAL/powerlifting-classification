@@ -15,8 +15,8 @@ Models are compared on accuracy and macro F1, since the federations are imbalanc
 
 ![Model comparison](./pl-model-comparison.png)
 
-Accuracy per model on the test set. Random Forest came out best.
+Scores for six input features.
 
 ![Confusion matrix](./pl-confusion-matrix.png)
 
-Confusion matrix for the four federations on the test set.
+Confusion matrix for six classes on the test set.
